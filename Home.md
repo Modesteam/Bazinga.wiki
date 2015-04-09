@@ -1,1 +1,1 @@
-[XMind](http://i.imgur.com/xYsZmIP.png)
+![XMind](http://i.imgur.com/xYsZmIP.png)
